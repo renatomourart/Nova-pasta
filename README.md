@@ -1,8 +1,8 @@
-# 🚀 Auditoria e Enriquecimento de Base de Clientes (ERP x Indústria)
+# Auditoria e Enriquecimento de Base de Clientes (ERP x Indústria)
 
 Um pipeline de Engenharia de Dados desenvolvido em Python para automatizar a conciliação entre bases de clientes fornecidas por indústrias parceiras e o banco de dados interno do ERP (MySQL). O script identifica *gaps* de cadastro e enriquece automaticamente os dados faltantes consumindo a **Brasil API**.
 
-## 🧠 Arquitetura e Funcionalidades
+##Arquitetura e Funcionalidades
 
 * **Extração e Limpeza (Data Cleansing):** Leitura de planilhas `.xlsx` ou `.csv` externas com padronização via Expressões Regulares (Regex) para higienização de CPFs e CNPJs.
 * **Conciliação de Banco de Dados:** Conexão direta com o banco MySQL do ERP para mapeamento de chaves primárias (`PES_CODIGO`) e execução de cruzamentos para identificar clientes não cadastrados.
